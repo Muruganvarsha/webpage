@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxe Boutique</title>
+
+<style>
+/* --- BASIC STYLE --- */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: black;
+  color: gold;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+
+/* --- NAVBAR --- */
+
+.navbar {
+  background: gold;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;   /* Added */
+  top: 0;             /* Added */
+  z-index: 1000;      /* Added */
+}
+
+
+.logo {
+  width: 70px;
+  border-radius: 10px;
+  border: 3px solid gold;
+  box-shadow: 0 0 15px gold;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  margin: 0 15px;
+}
+
+/* --- HOME SLIDESHOW --- */
+.home-section {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  animation: changeBg 15s infinite ease-in-out;
+}
+
+@keyframes changeBg {
+  0% { background-image: url("./ph1.jpg"); }
+  33% { background-image: url("./p2.jpg"); }
+  66% { background-image: url("./p3.jpg"); }
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: gold;
+  font-size: 30px;
+  text-align: center;
+}
+
+/* --- SECTIONS --- */
+section {
+  padding: 40px;
+}
+
+/* --- PRODUCTS --- */
+.products {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.item {
+  margin: 10px;
+}
+
+.p-img {
+  width: 200px;
+  border: 2px solid gold;
+  border-radius: 10px;
+}
+
+/* --- CONTACT --- */
+.contact-box {
+  width: 300px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-box input,
+.contact-box textarea {
+  padding: 10px;
+  border-radius: 5px;
+  background: black;
+  color: gold;
+  border: 2px solid gold;
+}
+
+button {
+  padding: 10px;
+  background: gold;
+  color: black;
+  border: none;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* --- FOOTER --- */
+footer {
+  background: gold;
+  color: black;
+  padding: 10px;
+  font-weight: bold;
+}
+.p-img {
+  width: 200px;
+  border: 2px solid gold;
+  border-radius: 10px;
+  transition: transform 0.4s ease;   /* smooth zoom */
+}
+
+.p-img:hover {
+  transform: scale(1.15);   /* zoom effect */
+  box-shadow: 0 0 15px gold;
+}
+/* --- PRODUCTS --- */
+.products {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;              /* Equal spacing for grid */
+}
+
+.item {
+  width: 220px;           /* Equal box size */
+  text-align: center;
+}
+.common-bg {
+  background-image: url("./botique.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  color: gold;
+}
+
+.common-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.common-bg * {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<div class="navbar">
+  <img src="./logo.jpg" class="logo">
+  <div class="menu">
+    <a href="#home">Home</a>
+    <a href="#collection">Collection</a>
+    <a href="#offer">Offer</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+
+<!-- HOME -->
+<section id="home" class="home-section">
+  <div class="overlay">
+    <h1>Welcome to Luxe Boutique</h1>
+    <p>Luxury Fashion Collection</p>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+ 
+<section id="collection" class="common-bg">
+
+<section id="collection">
+  <h2>Our Collections</h2>
+
+  <div class="products">
+    <div class="item">
+      <img src="./dress1.jpg" class="p-img">
+      <p>Black Luxury Dress ₹1999</p>
+    </div>
+
+    <div class="item">
+      <img src="./dress2.jpg" class="p-img">
+      <p>Golden Dress ₹2499</p>
+    </div>
+
+    <div class="item">
+      <img src="./dress3.jpg" class="p-img">
+      <p>Designer Premium ₹2799</p>
+    </div>
+
+    <div class="item">
+      <img src="./dr5.jpg" class="p-img">
+      <p>Traditional Premium ₹1999</p>
+    </div>
+
+    <div class="item">
+      <img src="./dress4.jpg" class="p-img">
+      <p>Silk Designer Gown ₹2500</p>
+    </div>
+
+    <div class="item">
+      <img src="./dre6.jpg" class="p-img">
+      <p>Elegant Premium ₹2799</p>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+ 
+<section id="offer" class="common-bg">
+
+<section id="offer">
+  <h2>Special Offer</h2>
+  <h3> Flat 20% OFF On All Luxury Dresses </h3>
+  <p>Limited Time Offer — Grab Now!</p>
+</section>
+
+<!-- ABOUT -->
+ 
+<section id="about" class="common-bg">
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Luxe Boutique — Trusted Luxury Fashion Brand Since 2025.</p>
+  <p>Unique, Elegant & Premium Quality Designs.</p>
+</section>
+
+<!-- CONTACT -->
+ <section id="contact" class="common-bg">
+
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form class="contact-box">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 Luxe Boutique — All Rights Reserved
+</footer>
+
+</body>
+</html>
